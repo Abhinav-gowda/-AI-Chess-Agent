@@ -1,0 +1,21 @@
+# AI Chess Game Requirements
+
+# Core dependencies
+streamlit>=1.28.0
+python-chess>=1.9.0
+autogen-agentchat>=0.2.0
+openai>=1.3.0
+
+# For AI agents
+aiohttp>=3.9.0
+asyncio>=3.4.3
+
+# For board visualization
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# For environment and config
+python-dotenv>=1.0.0
+
+# For logging and debugging
+loguru>=0.7.0
